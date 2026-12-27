@@ -70,7 +70,7 @@ jobs:
 
 # next job (on a fresh runner)
   apply:
-    name: "Apply | run07| 2026-12-27 09:41 PST"
+    name: "Apply | run07 | 2026-12-27 09:41 PST"
     runs-on: ubuntu-24.04
     # Don't run job till the plan job is done 
     needs: plan
